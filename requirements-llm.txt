@@ -1,0 +1,6 @@
+# Optional — only needed if you want REAL Claude-generated reports instead
+# of the free mock-mode fallback. Install with:
+#   pip install -r requirements-llm.txt
+anthropic>=0.69.0
+python-dotenv>=1.0.0
+yfinance>=0.2.40

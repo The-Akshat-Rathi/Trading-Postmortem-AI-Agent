@@ -1,0 +1,8 @@
+# Core dependencies — required to run the pipeline in MOCK MODE (no API key),
+# including the CLI, the Streamlit dashboard, and the test suite.
+pandas>=2.2.0
+pydantic>=2.7.0
+streamlit>=1.38.0
+langgraph>=0.2.0
+pytest>=8.0.0
+openpyxl>=3.1.0
